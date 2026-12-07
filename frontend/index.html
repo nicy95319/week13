@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aero 新品展示平台</title>
+  <link rel="stylesheet" href="/css/showcase.css" />
+</head>
+<body>
+  <header class="masthead">
+    <div class="masthead-inner">
+      <div class="brand-lockup">
+        <span class="brand-mark">AERO //</span>
+        <h1 class="brand-title">Aero 新品展示平台</h1>
+      </div>
+
+      <nav class="nav-links" aria-label="主要導覽">
+        <a href="/index.html" class="active">產品展示</a>
+        <a href="/inquiry.html">客戶詢價</a>
+        <a href="/admin.html">後台管理</a>
+      </nav>
+
+      <div id="user-panel" class="user-panel"></div>
+    </div>
+  </header>
+
+  <section class="hero-band">
+    <div class="hero-inner">
+      <div>
+        <h2 class="hero-headline">精準硬體規格，<br />為專業工作流而設</h2>
+        <p class="hero-lead">
+          瀏覽 Aero 全系列商務與周邊設備，依分類或技術關鍵字即時篩選規格，並建立採購詢價暫存清單。
+        </p>
+      </div>
+
+      <aside class="hero-index-card" aria-label="產品分類索引">
+        <div class="hero-index-header">
+          <span>PRODUCT INDEX</span>
+          <span>5 CATEGORIES</span>
+        </div>
+        <ul class="hero-index-list">
+          <li class="hero-index-item">
+            <button type="button" data-category-jump="輸入裝置">輸入裝置</button>
+            <span class="hero-index-code">01</span>
+          </li>
+          <li class="hero-index-item">
+            <button type="button" data-category-jump="簡報配件">簡報配件</button>
+            <span class="hero-index-code">02</span>
+          </li>
+          <li class="hero-index-item">
+            <button type="button" data-category-jump="儲存裝置">儲存裝置</button>
+            <span class="hero-index-code">03</span>
+          </li>
+          <li class="hero-index-item">
+            <button type="button" data-category-jump="音訊裝置">音訊裝置</button>
+            <span class="hero-index-code">04</span>
+          </li>
+          <li class="hero-index-item">
+            <button type="button" data-category-jump="電腦主機">電腦主機</button>
+            <span class="hero-index-code">05</span>
+          </li>
+          <li class="hero-index-item">
+            <button type="button" data-category-jump="全部">檢視全部</button>
+            <span class="hero-index-code">ALL</span>
+          </li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <main class="catalog-shell">
+    <section aria-label="Aero 新品規格與篩選">
+      <div class="toolbar">
+        <div class="category-pills" role="tablist" aria-label="產品分類快速篩選">
+          <button type="button" class="category-pill is-active" data-category="全部">全部</button>
+          <button type="button" class="category-pill" data-category="輸入裝置">輸入裝置</button>
+          <button type="button" class="category-pill" data-category="簡報配件">簡報配件</button>
+          <button type="button" class="category-pill" data-category="儲存裝置">儲存裝置</button>
+          <button type="button" class="category-pill" data-category="音訊裝置">音訊裝置</button>
+          <button type="button" class="category-pill" data-category="電腦主機">電腦主機</button>
+        </div>
+
+        <div class="search-controls">
+          <label class="sr-select-wrap" for="category-select">
+            分類
+            <select id="category-select">
+              <option value="全部">全部</option>
+              <option value="輸入裝置">輸入裝置</option>
+              <option value="簡報配件">簡報配件</option>
+              <option value="儲存裝置">儲存裝置</option>
+              <option value="音訊裝置">音訊裝置</option>
+              <option value="電腦主機">電腦主機</option>
+            </select>
+          </label>
+          <input
+            type="text"
+            id="keyword-input"
+            class="search-input"
+            placeholder="輸入產品名稱或規格..."
+            aria-label="搜尋關鍵字"
+          />
+          <button type="button" id="btn-search" class="btn-search">篩選</button>
+        </div>
+      </div>
+
+      <div class="workspace-layout">
+        <div>
+          <div class="catalog-meta-bar">
+            <span>Aero 新品規格與篩選</span>
+            <span id="result-count" class="catalog-count">載入中...</span>
+          </div>
+          <div id="product-grid" class="product-grid">載入中...</div>
+        </div>
+
+        <aside class="draft-rail" aria-label="詢價暫存清單">
+          <div class="draft-rail-header">
+            <h2>詢價暫存清單</h2>
+            <span id="draft-count" class="draft-badge">0 件</span>
+          </div>
+          <ul id="draft-list" class="draft-list">
+            <li class="muted">尚未加入任何產品</li>
+          </ul>
+          <div id="draft-summary" class="draft-summary" hidden>
+            <span>暫估小計</span>
+            <span id="draft-total" class="draft-total-amount">NT$ 0</span>
+          </div>
+          <div id="draft-actions" class="draft-actions" hidden>
+            <button type="button" id="btn-clear-draft" class="draft-clear-btn">清空清單</button>
+          </div>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <script src="/js/common.js"></script>
+  <script src="/js/products.js"></script>
+</body>
+</html>
